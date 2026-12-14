@@ -1,0 +1,17 @@
+[
+  {
+    "domain": "tbank.ru",
+    "exceptions": ["i.ivanov@tbank.ru"],
+    "additionalAddresses": ["t.tbankovich@tbank.ru", "v.veronickovna@tbank.ru"]
+  },
+  {
+    "domain": "alfa.com",
+    "exceptions": ["s.sergeev@alfa.com", "a.andreev@alfa.com"],
+    "additionalAddresses": ["v.vladislavovich@alfa.com"]
+  },
+  {
+    "domain": "vtb.ru",
+    "exceptions": [],
+    "additionalAddresses": ["a.aleksandrov@vtb.ru"]
+  }
+]

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Anserem/Anserem.csproj" />
+  <Project Path="tests/Anserem.Tests/Anserem.Tests.csproj" />
+</Solution>

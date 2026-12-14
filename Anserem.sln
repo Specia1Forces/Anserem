@@ -1,0 +1,36 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{94A58023-160F-4D91-8057-CCBEB4FBC324}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anserem", "Anserem\Anserem.csproj", "{6E5E24B0-9141-4D96-84F6-0A9B654C61FB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0F8207AC-90FE-4281-9FB7-18492BA6CB06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anserem.Tests", "tests\Anserem.Tests\Anserem.Tests.csproj", "{DCD8165C-8A20-4F42-8794-1AD7B330B37D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6E5E24B0-9141-4D96-84F6-0A9B654C61FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E5E24B0-9141-4D96-84F6-0A9B654C61FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E5E24B0-9141-4D96-84F6-0A9B654C61FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E5E24B0-9141-4D96-84F6-0A9B654C61FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCD8165C-8A20-4F42-8794-1AD7B330B37D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCD8165C-8A20-4F42-8794-1AD7B330B37D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCD8165C-8A20-4F42-8794-1AD7B330B37D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCD8165C-8A20-4F42-8794-1AD7B330B37D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6E5E24B0-9141-4D96-84F6-0A9B654C61FB} = {94A58023-160F-4D91-8057-CCBEB4FBC324}
+		{DCD8165C-8A20-4F42-8794-1AD7B330B37D} = {0F8207AC-90FE-4281-9FB7-18492BA6CB06}
+	EndGlobalSection
+EndGlobal

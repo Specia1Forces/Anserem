@@ -1,0 +1,34 @@
+[
+  {
+    "from": "",
+    "to": "q.qweshnikov@batut.com; w.petrov@alfa.com;",
+    "copy": "f.patit@buisness.com",
+    "blindCopy": "",
+    "title": "",
+    "body": ""
+  },
+  {
+    "from": "",
+    "to": "t.kogni@acl.com",
+    "copy": "i.ivanov@tbank.ru",
+    "blindCopy": "",
+    "title": "",
+    "body": ""
+  },
+  {
+    "from": "",
+    "to": "t.kogni@acl.com; i.ivanov@tbank.ru;",
+    "copy": "e.gras@tbank.ru; t.tbankovich@tbank.ru; v.veronickovna@tbank.ru;",
+    "blindCopy": "",
+    "title": "",
+    "body": ""
+  },
+  {
+    "from": "",
+    "to": "z.xcy@email.com",
+    "copy": "p.rivet@email.com",
+    "blindCopy": "",
+    "title": "",
+    "body": ""
+  }
+]
